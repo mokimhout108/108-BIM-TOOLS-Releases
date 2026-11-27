@@ -1,0 +1,12 @@
+{
+  "product": "108.BIM.TOOLS",
+  "version": "2.12.2",
+  "release_date": "2026-11-27",
+  "revit_versions": [
+    2025,
+    2026
+  ],
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.2/108.BIM_TOOLS_Setup_v2.12.2_2026-11-27.exe",
+  "sha256": "8ECAF0551BF0A5A26081B0C6C36831D8E6937D8982AE55D08DE492D7E5D7FD8C",
+  "release_notes": "Same activation and Telegram bot as Manage. Account: Check, Download and Install. Preserve activation and Manage files. Current-display transparent PNG export."
+}
