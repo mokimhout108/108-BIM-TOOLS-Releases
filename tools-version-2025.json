@@ -1,0 +1,8 @@
+{
+  "version": "2.12.3",
+  "release_date": "2026-11-27",
+  "mandatory": false,
+  "release_notes": "Product-specific Tools activation requests in the existing Telegram bot. Existing shared activation codes remain valid. Account feed cache refresh and activation-file preservation improvements.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.3/update-2025.zip",
+  "sha256": "9fce7b7b87a1da7149f0073e4563326bc5149e36c7c8973a694340e107e884a6"
+}
