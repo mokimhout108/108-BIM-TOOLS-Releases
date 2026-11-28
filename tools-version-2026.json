@@ -1,8 +1,8 @@
 {
-  "version": "2.12.3",
-  "release_date": "2026-11-27",
+  "version": "2.12.4",
+  "release_date": "2026-11-28",
   "mandatory": false,
-  "release_notes": "Product-specific Tools activation requests in the existing Telegram bot. Existing shared activation codes remain valid. Account feed cache refresh and activation-file preservation improvements.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.3/update.zip",
-  "sha256": "27b1ff86d625b9cad730548fc1a2e777a8009c5b09f6d1309d3c559a25284396"
+  "release_notes": "Account: Install update automatically downloads, verifies and starts installation. Revit-year-specific update feeds select matching packages. Save before closing Revit; existing activation is preserved. Older clients require a one-time package upgrade to enable the new workflow.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.4/update.zip",
+  "sha256": "5273086504747260fc632363de6ab0c45824bae1a202e730963f3421b876ca39"
 }
