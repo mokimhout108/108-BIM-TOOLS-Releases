@@ -1,0 +1,8 @@
+{
+    "version":  "2.12.20",
+    "release_date":  "2026-12-10",
+    "mandatory":  false,
+    "release_notes":  "Drawing registry: Export to Sheet, Export to Revit schedule and update it later, review marks from the website. Includes Revit 2027.",
+    "download_url":  "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.20/update-2027.zip",
+    "sha256":  "9e00bbf2553579a42d5c7af6cc562ce9f6f81831375a2f71fbad815e57062d58"
+}

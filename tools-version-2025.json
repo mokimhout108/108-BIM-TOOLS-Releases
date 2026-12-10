@@ -1,8 +1,8 @@
 {
-  "version": "2.12.4",
-  "release_date": "2026-11-28",
-  "mandatory": false,
-  "release_notes": "Account: Install update automatically downloads, verifies and starts installation. Revit-year-specific update feeds select matching packages. Save before closing Revit; existing activation is preserved. Older clients require a one-time package upgrade to enable the new workflow.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.4/update-2025.zip",
-  "sha256": "cd13ac29b35332416c55b89fee6a4e444f9dd029b678289ab9a2d6bdb500db4d"
+    "version":  "2.12.20",
+    "release_date":  "2026-12-10",
+    "mandatory":  false,
+    "release_notes":  "Drawing registry: Export to Sheet, Export to Revit schedule and update it later, review marks from the website. Includes Revit 2027.",
+    "download_url":  "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.20/update-2025.zip",
+    "sha256":  "076a1106f8bd86f2891b7ab093ba1b175ec96397f3bb343f415e7f257f6e0c12"
 }
