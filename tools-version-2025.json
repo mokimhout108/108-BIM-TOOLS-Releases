@@ -1,8 +1,8 @@
 {
-  "version": "2.12.35",
+  "version": "2.12.36",
   "release_date": "2026-12-15",
   "mandatory": false,
-  "release_notes": "New in Tools 2.12.35 for Revit 2025. Choose Update & keep working for future updates. Downloads continue when you close Account and install after normal exit. Includes Drawing Registry batch review and Undo. Older versions may ask to restart for this upgrade. Save your work first.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.35/update-2025.zip",
-  "sha256": "7c7f30d6755d4a0928498b31135c7697355921424dbb43b13b9a24fee647fd7c"
+  "release_notes": "Split & Join for Revit 2025. Split floors or ceilings by room, line or sketch. Join compatible flat pieces. Keep working and load the update at your next Revit launch.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.36/update-2025.zip",
+  "sha256": "b1daffbee440f6c3d0ed2e4d12de8b0d8e6870e0ce7d05ef7d20a9ddb36e4335"
 }

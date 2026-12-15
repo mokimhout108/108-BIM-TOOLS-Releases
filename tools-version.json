@@ -1,6 +1,6 @@
 {
   "product": "108.BIM.TOOLS",
-  "version": "2.12.35",
+  "version": "2.12.36",
   "release_date": "2026-12-15",
   "mandatory": false,
   "revit_versions": [
@@ -9,6 +9,6 @@
     2027
   ],
   "release_notes": "",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.35/108.BIM_TOOLS_KeepWorking_v2.12.35.exe",
-  "sha256": "4b8df96e817148941b7c56c8572e7a0ecadbe6c6b3b894a6bf9f6ae81fbb2a10"
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.36/108.BIM_TOOLS_KeepWorking_v2.12.36.exe",
+  "sha256": "bc6aa35ee4d9e3616b1a7fdaed609ed9cf4921ade7bd4e24a38cfbb7b8198f4c"
 }
