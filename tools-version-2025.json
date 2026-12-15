@@ -1,8 +1,12 @@
 {
-  "version": "2.12.36",
+  "version": "2.12.37",
   "release_date": "2026-12-15",
   "mandatory": false,
-  "release_notes": "Split & Join for Revit 2025. Split floors or ceilings by room, line or sketch. Join compatible flat pieces. Keep working and load the update at your next Revit launch.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.36/update-2025.zip",
-  "sha256": "b1daffbee440f6c3d0ed2e4d12de8b0d8e6870e0ce7d05ef7d20a9ddb36e4335"
+  "release_notes": "Keep Revit and AutoCAD open. Install the update, close Account and review the Revit prompt. Includes finish previews and room boundary checks.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.37/108.BIM_TOOLS_UpdateNow_v2.12.37.exe",
+  "sha256": "f4682bd3d25ccf7aa2182878f19e73c24d3854ef8631a0624bb191b46de74790",
+  "update_now": {
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.37/108.BIM_TOOLS_UpdateNow_v2.12.37.exe",
+    "sha256": "f4682bd3d25ccf7aa2182878f19e73c24d3854ef8631a0624bb191b46de74790"
+  }
 }
