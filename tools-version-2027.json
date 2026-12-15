@@ -1,8 +1,8 @@
 {
-  "version": "2.12.33",
+  "version": "2.12.34",
   "release_date": "2026-12-15",
   "mandatory": false,
-  "release_notes": "Revit 2027: Find Room by Option in the Tools dropdown under Design Option. Place and tag rooms, create color fill legends, and color rooms in 3D. Includes selectable room diagram shapes and a Revit-only DWG/DXF export mode.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.33/update-2027.zip",
-  "sha256": "23542275e605a6da5c56510999755215ed275557b0e24be7db18145f161b0fa3"
+  "release_notes": "Install once to enable automatic updates. Tools checks at startup and installs verified updates after you close Revit 2027. Turn off automatic installation in Account to receive notifications only.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.34/update-2027.zip",
+  "sha256": "cf3dabcd918ee6bc600209885cd01e31670a224a179c3860ffc2e8b9a88d5dbe"
 }

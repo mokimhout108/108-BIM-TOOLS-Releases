@@ -1,13 +1,14 @@
 {
-    "product":  "108.BIM.TOOLS",
-    "version":  "2.12.20",
-    "release_date":  "2026-12-10",
-    "revit_versions":  [
-                           2025,
-                           2026,
-                           2027
-                       ],
-    "download_url":  "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.20/108.BIM_TOOLS_Setup_v2.12.20_2026-12-10.exe",
-    "sha256":  "84F5D34422FC68097B0DD836CF8E39379847EF369757A221004B1107ABECEF0E",
-    "release_notes":  "Drawing registry: Export to Sheet, Export to Revit schedule and update it later, review marks from the website. Includes Revit 2027."
+  "product": "108.BIM.TOOLS",
+  "version": "2.12.34",
+  "release_date": "2026-12-15",
+  "mandatory": false,
+  "revit_versions": [
+    2025,
+    2026,
+    2027
+  ],
+  "release_notes": "Install once to enable automatic updates.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.34/108.BIM_TOOLS_Setup_v2.12.34_2026-12-15.exe",
+  "sha256": "c15cd20c14b7463cdae1c2d9ed1586b6526f1d94666118207ca2b16e0b63eadf"
 }
