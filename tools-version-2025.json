@@ -1,8 +1,8 @@
 {
-  "version": "2.12.34",
+  "version": "2.12.35",
   "release_date": "2026-12-15",
   "mandatory": false,
-  "release_notes": "Install once to enable automatic updates. Tools checks at startup and installs verified updates after you close Revit 2025. Turn off automatic installation in Account to receive notifications only.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.34/update-2025.zip",
-  "sha256": "6e53bbde97abb04870707b8b736737c9b97c9c2e41a60496be0c2e28163755e8"
+  "release_notes": "New in Tools 2.12.35 for Revit 2025. Choose Update & keep working for future updates. Downloads continue when you close Account and install after normal exit. Includes Drawing Registry batch review and Undo. Older versions may ask to restart for this upgrade. Save your work first.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.35/update-2025.zip",
+  "sha256": "7c7f30d6755d4a0928498b31135c7697355921424dbb43b13b9a24fee647fd7c"
 }

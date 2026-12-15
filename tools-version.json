@@ -1,6 +1,6 @@
 {
   "product": "108.BIM.TOOLS",
-  "version": "2.12.34",
+  "version": "2.12.35",
   "release_date": "2026-12-15",
   "mandatory": false,
   "revit_versions": [
@@ -8,7 +8,7 @@
     2026,
     2027
   ],
-  "release_notes": "Install once to enable automatic updates.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.34/108.BIM_TOOLS_Setup_v2.12.34_2026-12-15.exe",
-  "sha256": "c15cd20c14b7463cdae1c2d9ed1586b6526f1d94666118207ca2b16e0b63eadf"
+  "release_notes": "New in Tools 2.12.35 for Revit. Choose Update & keep working for future updates. Downloads continue when you close Account and install after normal exit. Includes Drawing Registry batch review and Undo. Older versions may ask to restart for this upgrade. Save your work first.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.35/108.BIM_TOOLS_Setup_v2.12.35_2026-12-15.exe",
+  "sha256": "668ac5db5e8044168f598f1e2a522c879b3d1f9d5348100a0f1679eb9dc7b3fd"
 }
