@@ -1,8 +1,8 @@
 {
-    "version":  "2.12.20",
-    "release_date":  "2026-12-10",
-    "mandatory":  false,
-    "release_notes":  "Drawing registry: Export to Sheet, Export to Revit schedule and update it later, review marks from the website. Includes Revit 2027.",
-    "download_url":  "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.20/update-2025.zip",
-    "sha256":  "076a1106f8bd86f2891b7ab093ba1b175ec96397f3bb343f415e7f257f6e0c12"
+  "version": "2.12.33",
+  "release_date": "2026-12-15",
+  "mandatory": false,
+  "release_notes": "Revit 2025: Find Room by Option in the Tools dropdown under Design Option. Place and tag rooms, create color fill legends, and color rooms in 3D. Includes selectable room diagram shapes and a Revit-only DWG/DXF export mode.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.33/update-2025.zip",
+  "sha256": "15b3b8144e7f7f7b8c4946ae0b203706a77937ece650e3cbc0a70ec18588c210"
 }
