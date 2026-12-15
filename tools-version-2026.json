@@ -1,12 +1,12 @@
 {
-  "version": "2.12.37",
-  "release_date": "2026-12-15",
+  "version": "2.12.38",
+  "release_date": "2026-12-16",
   "mandatory": false,
-  "release_notes": "Keep Revit and AutoCAD open. Install the update, close Account and review the Revit prompt. Includes finish previews and room boundary checks.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.37/108.BIM_TOOLS_UpdateNow_v2.12.37.exe",
-  "sha256": "f4682bd3d25ccf7aa2182878f19e73c24d3854ef8631a0624bb191b46de74790",
+  "release_notes": "BOQ Suite adds Brick, Door and Window, Exterior and Curtain Wall takeoffs with type fields and Excel. Virtual Room supports design studies. Test in a copy first. Use Update Now for live commands.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.38/update-2026.zip",
+  "sha256": "eb0460ab572bad15f9c4375cf5f69e1f227834e2ec4815463bde7ba181c587a0",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.37/108.BIM_TOOLS_UpdateNow_v2.12.37.exe",
-    "sha256": "f4682bd3d25ccf7aa2182878f19e73c24d3854ef8631a0624bb191b46de74790"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.38/108.BIM_TOOLS_UpdateNow_v2.12.38.exe",
+    "sha256": "928de56c5714af2844fd47793793e3798020479450ebd264e9d0cb458ebfbfb0"
   }
 }
