@@ -1,12 +1,12 @@
 {
-  "version": "2.12.39",
+  "version": "2.12.40",
   "release_date": "2026-12-16",
   "mandatory": false,
-  "release_notes": "Fixes Export to SketchUp via IFC. Refresh the active 3D preview, export and keep the textures folder next to the IFC. Existing installations can use Update Now.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.39/update-2026.zip",
-  "sha256": "7ec18574218b8a19c5008cd0669dfff3d741bd110cda85e83b11bce2984b58bb",
+  "release_notes": "New Revit to SketchUp menu with quick 3D view export, searchable Studio categories, a faster sample preview for large views and Open Output Folder. Use SKP or DAE for filtered exports.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.40/update-2026.zip",
+  "sha256": "d5615a1e679962c63a39861dde8604f932e6d5c45d949020d503042f197d0be3",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.39/108.BIM_TOOLS_UpdateNow_v2.12.39.exe",
-    "sha256": "760049f2c37c0df50a0e497071851f1ff76244a3bce06faf01dcca30e464bf70"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.40/108.BIM_TOOLS_UpdateNow_v2.12.40.exe",
+    "sha256": "126acbb3bad76078d9ba32988c2c480bf1e230e8474cfa08213b788d17cf9307"
   }
 }
