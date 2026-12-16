@@ -1,12 +1,12 @@
 {
-  "version": "2.12.40",
+  "version": "2.12.41",
   "release_date": "2026-12-16",
   "mandatory": false,
-  "release_notes": "New Revit to SketchUp menu with quick 3D view export, searchable Studio categories, a faster sample preview for large views and Open Output Folder. Use SKP or DAE for filtered exports.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.40/update-2026.zip",
-  "sha256": "d5615a1e679962c63a39861dde8604f932e6d5c45d949020d503042f197d0be3",
+  "release_notes": "Tag and restyle finish lines, follow saved print sets, rename views by sheet and work with host and linked faces. Includes site, 3D preview, Model Explorer and AI Modeling improvements. Close open TOOLS dialogs before using Update Now.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.41/update-2026.zip",
+  "sha256": "2c634133a0260de1a66dde18acd8ac84bc1cc18c39018da6ca48142e4829ee77",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.40/108.BIM_TOOLS_UpdateNow_v2.12.40.exe",
-    "sha256": "126acbb3bad76078d9ba32988c2c480bf1e230e8474cfa08213b788d17cf9307"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.41/108.BIM_TOOLS_UpdateNow_v2.12.41.exe",
+    "sha256": "54a579dff2fef1f6049a45aa308fc26f8b7c498c46506ebfe1f13d68a46daf9e"
   }
 }
