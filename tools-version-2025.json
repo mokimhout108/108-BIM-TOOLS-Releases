@@ -1,12 +1,12 @@
 {
-  "version": "2.12.38",
+  "version": "2.12.39",
   "release_date": "2026-12-16",
   "mandatory": false,
-  "release_notes": "BOQ Suite adds Brick, Door and Window, Exterior and Curtain Wall takeoffs with type fields and Excel. Virtual Room supports design studies. Test in a copy first. Use Update Now for live commands.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.38/update-2025.zip",
-  "sha256": "6194e5ba74376adfa367aeb51882d7831c6ab7f2915f0102143010b0c075dc95",
+  "release_notes": "Fixes Export to SketchUp via IFC. Refresh the active 3D preview, export and keep the textures folder next to the IFC. Existing installations can use Update Now.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.39/update-2025.zip",
+  "sha256": "b1314a6e945635b0becf45477a648429f626a827459fbac91231639ec434d262",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.38/108.BIM_TOOLS_UpdateNow_v2.12.38.exe",
-    "sha256": "928de56c5714af2844fd47793793e3798020479450ebd264e9d0cb458ebfbfb0"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.39/108.BIM_TOOLS_UpdateNow_v2.12.39.exe",
+    "sha256": "760049f2c37c0df50a0e497071851f1ff76244a3bce06faf01dcca30e464bf70"
   }
 }
