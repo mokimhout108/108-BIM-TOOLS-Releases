@@ -1,12 +1,12 @@
 {
-  "version": "2.12.42",
+  "version": "2.12.43",
   "release_date": "2026-12-17",
   "mandatory": false,
-  "release_notes": "Finish Studio cleans stepped miters, grays source walls and pins lines and tags. Expand legend previews and find SketchUp under Export. Close open TOOLS dialogs before using Update Now.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.42/update-2026.zip",
-  "sha256": "49052c9aa26c1ce4ce74c51811bce34af66dff06258dcdb4db263a4dee640fa6",
+  "release_notes": "Improved Floor, Ceiling and Wall Finish, Keynote Paint, Map & Site, Railing, Profile and Assembly, and Curtain Grid Designer. Close open TOOLS dialogs before using Update Now.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.43/update-2026.zip",
+  "sha256": "6988886890049e809a5cda0aa19c36031aa64d05632976bf9595a4055709de5f",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.42/108.BIM_TOOLS_UpdateNow_v2.12.42.exe",
-    "sha256": "5ebd593ad19044b284ab27ccc1d46bc3b1adb2dc0946df5bbc11da030779b087"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.43/108.BIM_TOOLS_UpdateNow_v2.12.43.exe",
+    "sha256": "3196dcdbc19125f1a99d1927de7fa40cae5d17ebec63410e9f8b8f4a792764a5"
   }
 }
