@@ -5,10 +5,10 @@
     2026,
     2027
   ],
-  "version": "2.12.41",
-  "release_date": "2026-12-16",
+  "version": "2.12.42",
+  "release_date": "2026-12-17",
   "mandatory": false,
-  "release_notes": "Tag and restyle finish lines, follow saved print sets, rename views by sheet and work with host and linked faces. Includes site, 3D preview, Model Explorer and AI Modeling improvements. Close open TOOLS dialogs before using Update Now.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.41/108.BIM_TOOLS_UpdateNow_v2.12.41.exe",
-  "sha256": "54a579dff2fef1f6049a45aa308fc26f8b7c498c46506ebfe1f13d68a46daf9e"
+  "release_notes": "",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.42/108.BIM_TOOLS_UpdateNow_v2.12.42.exe",
+  "sha256": "5ebd593ad19044b284ab27ccc1d46bc3b1adb2dc0946df5bbc11da030779b087"
 }
