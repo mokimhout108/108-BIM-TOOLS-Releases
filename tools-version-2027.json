@@ -1,12 +1,12 @@
 {
-  "version": "2.12.43",
-  "release_date": "2026-12-17",
+  "version": "2.12.44",
+  "release_date": "2026-12-18",
   "mandatory": false,
-  "release_notes": "Improved Floor, Ceiling and Wall Finish, Keynote Paint, Map & Site, Railing, Profile and Assembly, and Curtain Grid Designer. Close open TOOLS dialogs before using Update Now.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.43/update-2027.zip",
-  "sha256": "6c067ea3ce15e3c6159c05774cffb7dc364b014b155c06c74d1139327284cf06",
+  "release_notes": "Reduces work during Revit startup, shutdown and ribbon resizing. Keep working while Account downloads an update. Startup changes apply on the next normal Revit launch.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.44/update-2027.zip",
+  "sha256": "d31390008d842fc6582b289cbb378777d4f44595e4a0fd84257d019ebd76dd6d",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.43/108.BIM_TOOLS_UpdateNow_v2.12.43.exe",
-    "sha256": "3196dcdbc19125f1a99d1927de7fa40cae5d17ebec63410e9f8b8f4a792764a5"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.44/108.BIM_TOOLS_UpdateNow_v2.12.44.exe",
+    "sha256": "eefa29c82769fcf0e4cef68fe21ae58ddec80cff22e4a0e4bb8350c23d05ceee"
   }
 }
