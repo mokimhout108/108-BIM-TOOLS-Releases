@@ -1,12 +1,12 @@
 {
-  "version": "2.12.44",
-  "release_date": "2026-12-18",
+  "version": "2.12.45",
+  "release_date": "2026-12-22",
   "mandatory": false,
-  "release_notes": "Reduces work during Revit startup, shutdown and ribbon resizing. Keep working while Account downloads an update. Startup changes apply on the next normal Revit launch.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.44/update-2026.zip",
-  "sha256": "ba4993c1f135caadbeea4568037cad9fe8b32ba41d182352a6980e850dd1fa05",
+  "release_notes": "3D2BIM hides internal triangle edges in newly imported SketchUp and OBJ families. Reimport existing models to use this option.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.45/update-2026.zip",
+  "sha256": "1d99e8ce67e31ce0ba4d2ad63029fec13a75324126c0242f5291e405db3777a2",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.44/108.BIM_TOOLS_UpdateNow_v2.12.44.exe",
-    "sha256": "eefa29c82769fcf0e4cef68fe21ae58ddec80cff22e4a0e4bb8350c23d05ceee"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.45/108.BIM_TOOLS_UpdateNow_v2.12.45.exe",
+    "sha256": "a068270f696da9f69bdbb29ba2d3755a0eaa0801aff2f662dfa16ca288f6cf90"
   }
 }
