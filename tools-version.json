@@ -5,10 +5,10 @@
     2026,
     2027
   ],
-  "version": "2.12.45",
-  "release_date": "2026-12-22",
+  "version": "2.12.46",
+  "release_date": "2026-12-23",
   "mandatory": false,
   "release_notes": "",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.45/108.BIM_TOOLS_UpdateNow_v2.12.45.exe",
-  "sha256": "a068270f696da9f69bdbb29ba2d3755a0eaa0801aff2f662dfa16ca288f6cf90"
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.46/108.BIM_TOOLS_UpdateNow_v2.12.46.exe",
+  "sha256": "e4dbf0eb270f923415e7783418919736bc83cea851d4bf7cc0e3503298fa947e"
 }

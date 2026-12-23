@@ -1,12 +1,12 @@
 {
-  "version": "2.12.45",
-  "release_date": "2026-12-22",
+  "version": "2.12.46",
+  "release_date": "2026-12-23",
   "mandatory": false,
-  "release_notes": "3D2BIM hides internal triangle edges in newly imported SketchUp and OBJ families. Reimport existing models to use this option.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.45/update-2026.zip",
-  "sha256": "1d99e8ce67e31ce0ba4d2ad63029fec13a75324126c0242f5291e405db3777a2",
+  "release_notes": "Faster dialog settings and large lists, steadier zoom and ribbon layout, safer queued actions and improved update recovery.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.46/update-2026.zip",
+  "sha256": "2fa360782e2ea634603588fe2cbaf100159a0bfb080c125a01380be676176c3c",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.45/108.BIM_TOOLS_UpdateNow_v2.12.45.exe",
-    "sha256": "a068270f696da9f69bdbb29ba2d3755a0eaa0801aff2f662dfa16ca288f6cf90"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.46/108.BIM_TOOLS_UpdateNow_v2.12.46.exe",
+    "sha256": "e4dbf0eb270f923415e7783418919736bc83cea851d4bf7cc0e3503298fa947e"
   }
 }
