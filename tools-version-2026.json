@@ -1,12 +1,12 @@
 {
-  "version": "2.12.46",
-  "release_date": "2026-12-23",
+  "version": "2.12.47",
+  "release_date": "2026-12-28",
   "mandatory": false,
-  "release_notes": "Faster dialog settings and large lists, steadier zoom and ribbon layout, safer queued actions and improved update recovery.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.46/update-2026.zip",
-  "sha256": "2fa360782e2ea634603588fe2cbaf100159a0bfb080c125a01380be676176c3c",
+  "release_notes": "New AI Drafting pane and improved lighting, socket and conduit workflows. Restart Revit normally to load the new pane.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.47/update-2026.zip",
+  "sha256": "2a51d17d2af1effe42d973d066abbdbca5abab993835c25fa747c9912cb2eec6",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.46/108.BIM_TOOLS_UpdateNow_v2.12.46.exe",
-    "sha256": "e4dbf0eb270f923415e7783418919736bc83cea851d4bf7cc0e3503298fa947e"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.47/108.BIM_TOOLS_UpdateNow_v2.12.47.exe",
+    "sha256": "3459a96751e739b2dc535bcf55a5a6eafeda0b39218326bc795498b915fceaad"
   }
 }
