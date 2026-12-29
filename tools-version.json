@@ -5,10 +5,10 @@
     2026,
     2027
   ],
-  "version": "2.12.47",
-  "release_date": "2026-12-28",
+  "version": "2.12.48",
+  "release_date": "2026-12-29",
   "mandatory": false,
-  "release_notes": "",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.47/108.BIM_TOOLS_UpdateNow_v2.12.47.exe",
-  "sha256": "3459a96751e739b2dc535bcf55a5a6eafeda0b39218326bc795498b915fceaad"
+  "release_notes": "Animated guides for every TOOLS ribbon command and menu. Includes the original illustrations for all 227 entries in the December 28 user guide. Hover until the tooltip expands.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.48/108.BIM_TOOLS_UpdateNow_v2.12.48.exe",
+  "sha256": "6009d8f11381758e802880ba3babfed80fa6143ce10b4729caba222fe27310e3"
 }

@@ -1,12 +1,12 @@
 {
-  "version": "2.12.47",
-  "release_date": "2026-12-28",
+  "version": "2.12.48",
+  "release_date": "2026-12-29",
   "mandatory": false,
-  "release_notes": "New AI Drafting pane and improved lighting, socket and conduit workflows. Restart Revit normally to load the new pane.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.47/update-2025.zip",
-  "sha256": "dfdd654ff18cb7a38b4285c25e655e7efee9fdd6a5e24d11a52db1939e316713",
+  "release_notes": "Animated guides for every TOOLS ribbon command and menu. Includes the original illustrations for all 227 entries in the December 28 user guide. Hover until the tooltip expands.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.48/update-2025.zip",
+  "sha256": "96fdd58365148b642839d1b59282d26d349f5369b6bc0c894b9719d7f8f3d006",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.47/108.BIM_TOOLS_UpdateNow_v2.12.47.exe",
-    "sha256": "3459a96751e739b2dc535bcf55a5a6eafeda0b39218326bc795498b915fceaad"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.48/108.BIM_TOOLS_UpdateNow_v2.12.48.exe",
+    "sha256": "6009d8f11381758e802880ba3babfed80fa6143ce10b4729caba222fe27310e3"
   }
 }
