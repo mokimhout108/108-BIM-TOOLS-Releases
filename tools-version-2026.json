@@ -1,12 +1,12 @@
 {
-  "version": "2.12.48",
+  "version": "2.12.49",
   "release_date": "2026-12-29",
   "mandatory": false,
-  "release_notes": "Animated guides for every TOOLS ribbon command and menu. Includes the original illustrations for all 227 entries in the December 28 user guide. Hover until the tooltip expands.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.48/update-2026.zip",
-  "sha256": "3baf7119f9e904951de1f55c39b249d7f5a425bb2d19956eddaf05be97ada1f1",
+  "release_notes": "AI Drafting now shows a moving cursor, placement progress and live 3D updates. Draw from photos with your own agent account, review multiple floors, place dimensions and loaded furniture, and check openings. Restart Revit normally to load the updated AI pane.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.49/update-2026.zip",
+  "sha256": "870c3e6fda3832cfeaf8044f180da891a117966532cf1af4d7212e860d16c1b6",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.48/108.BIM_TOOLS_UpdateNow_v2.12.48.exe",
-    "sha256": "6009d8f11381758e802880ba3babfed80fa6143ce10b4729caba222fe27310e3"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.49/108.BIM_TOOLS_UpdateNow_v2.12.49.exe",
+    "sha256": "beeaa0ccd694715ed7bc82ef6aef38abe975323781a014d29a4f0ff17334e567"
   }
 }
