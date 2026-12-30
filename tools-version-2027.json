@@ -1,12 +1,12 @@
 {
-  "version": "2.12.49",
-  "release_date": "2026-12-29",
+  "version": "2.12.50",
+  "release_date": "2026-12-30",
   "mandatory": false,
-  "release_notes": "AI Drafting now shows a moving cursor, placement progress and live 3D updates. Draw from photos with your own agent account, review multiple floors, place dimensions and loaded furniture, and check openings. Restart Revit normally to load the updated AI pane.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.49/update-2027.zip",
-  "sha256": "ae35f020e3a0eb41600dfe7636a0ebc15adaf401589e86666b8b64dda0e932e2",
+  "release_notes": "AI Drafting matches measured plan spans, wall and slab thicknesses, openings and compatible family sizes. Watch placement in plan and 3D. Restart Revit normally to load the new pane. Check estimated dimensions before use.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.50/update-2027.zip",
+  "sha256": "85742e62d9bf86054432e30e1d560cf33eae2bf68461bbd1af94a7880500ac28",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.49/108.BIM_TOOLS_UpdateNow_v2.12.49.exe",
-    "sha256": "beeaa0ccd694715ed7bc82ef6aef38abe975323781a014d29a4f0ff17334e567"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.50/108.BIM_TOOLS_UpdateNow_v2.12.50.exe",
+    "sha256": "6aff2a6ac26da328fc318882b239abd0eacb6f4788218d845a3ff3ed742e1f6a"
   }
 }
