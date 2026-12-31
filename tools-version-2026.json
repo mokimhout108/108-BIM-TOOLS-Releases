@@ -1,12 +1,12 @@
 {
-  "version": "2.12.50",
-  "release_date": "2026-12-30",
+  "version": "2.12.51",
+  "release_date": "2026-12-31",
   "mandatory": false,
-  "release_notes": "AI Drafting matches measured plan spans, wall and slab thicknesses, openings and compatible family sizes. Watch placement in plan and 3D. Restart Revit normally to load the new pane. Check estimated dimensions before use.",
-  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.50/update-2026.zip",
-  "sha256": "0f8042153937335bf01d6bee8a0fd556a02492b5d035d8ed18c9ed0edfc0e635",
+  "release_notes": "Report Error from the Account panel or AI Drafting. Review the text and optional screenshot, then save a local ZIP to share. AI Drafting handles long notes and empty optional lists. Restart Revit normally to load all changes.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.51/update-2026.zip",
+  "sha256": "d11d786f31804b1125958db7e3c68aae08e7bcb355e2ae1affa598f90638f3da",
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.50/108.BIM_TOOLS_UpdateNow_v2.12.50.exe",
-    "sha256": "6aff2a6ac26da328fc318882b239abd0eacb6f4788218d845a3ff3ed742e1f6a"
+    "download_url": "https://github.com/mokimhout108/108-BIM-TOOLS-Releases/releases/download/v2.12.51/108.BIM_TOOLS_UpdateNow_v2.12.51.exe",
+    "sha256": "7f7dc50de69268307f75ff831c3f0b2f16d9cc114e0e5a73f350da1bc2703631"
   }
 }
